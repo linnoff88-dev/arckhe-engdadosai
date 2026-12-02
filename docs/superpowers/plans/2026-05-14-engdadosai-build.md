@@ -8,7 +8,7 @@
 
 **Tech Stack:** HTML5, Tailwind CSS (CDN), Vanilla JS, Inter font (Google Fonts), GitHub Pages
 
-**Content source:** `/home/nmaldaner/projetos/engdadosai/doc/dataeng (1).txt` (main transcript) + `/doc/Texto colado (1).txt` (skills transcript) + 10 infographics in `/doc/*.png`
+**Content source:** `/home/nmaldaner/projetos/arckhe-engdadosai/doc/dataeng (1).txt` (main transcript) + `/doc/Texto colado (1).txt` (skills transcript) + 10 infographics in `/doc/*.png`
 
 **MASTER reference:** `/home/nmaldaner/.claude/skills/formato-curso/references/MASTER_COMPLETO.md`
 
@@ -17,7 +17,7 @@
 ## File Map
 
 ```
-engdadosai/
+arckhe-engdadosai/
 ├── index.html                        # Landing page (all 3 trilhas)
 ├── curso/
 │   ├── trilha1/                      # Emerald — Fundamentos
@@ -563,7 +563,7 @@ git push -u origin main
 
 - [ ] Enable GitHub Pages via API or gh CLI
 ```bash
-gh api repos/linnoff88-dev/engdadosai/pages \
+gh api repos/linnoff88-dev/arckhe-engdadosai/pages \
   --method POST \
   -f source[branch]=main \
   -f source[path]=/ 2>/dev/null || echo "Pages already enabled or manual setup needed"

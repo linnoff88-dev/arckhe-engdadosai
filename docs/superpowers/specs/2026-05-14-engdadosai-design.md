@@ -21,7 +21,7 @@ Curso técnico e profundo sobre Engenharia de Dados aplicada a sistemas de IA e 
 ## Arquitetura de Arquivos
 
 ```
-engdadosai/
+arckhe-engdadosai/
 ├── index.html                      # Landing page do curso
 ├── doc/                            # Ativos de conteúdo (imagens + transcrições)
 └── curso/
